@@ -1,5 +1,5 @@
-pandas
-dash
-plotly
-statsmodels
-gunicorn
+pandas==3.1.2
+dash==4.5.2
+plotly==7.2.0
+statsmodels==0.15.0
+gunicorn==27.0.1
