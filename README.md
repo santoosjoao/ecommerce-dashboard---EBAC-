@@ -7,6 +7,12 @@ Dashboard interativo desenvolvido em Python para análise exploratória de dados
 
 O projeto foi desenvolvido como parte do curso de Análise de Dados da EBAC (Escola Britânica de Artes Criativas e Tecnologia), com o objetivo de transformar dados em visualizações interativas e facilitar a interpretação das informações.
 
+## Dashboard online
+
+[Acesse o dashboard interativo](https://ecommerce-analytics-dashboard-8iia.onrender.com)
+
+> O primeiro acesso pode demorar alguns instantes devido à hospedagem gratuita no Render.
+
 ## Tecnologias utilizadas
 
 - Python
